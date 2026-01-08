@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Study</title>
+    <link rel="stylesheet" href="OnlineProject.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <span>Edu</span>Study
+    </div>
+
+    <nav class="nav-links" id="navLinks ">
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">Features</a>
+        <a href="#">Mentors</a>
+        <a href="#">Pricing</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="btn login">Login</button>
+        <button class="btn signup">Sign Up</button>
+    </div>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+<section class="hero">
+    <div class="hero-content">
+        <h1>
+            Learn Anytime, Anywhere <br>
+            <span>Build Your Future Online</span>
+        </h1>
+        <p>
+            Live classes, recorded courses, expert mentors, and certifications —
+            all in one powerful learning platform.
+        </p>
+
+        <div class="hero-buttons">
+            <button class="btn primary">Explore Courses</button>
+            <button class="btn secondary">Free Demo Class</button>
+        </div>
+
+        <div class="hero-stats">
+            <div class="stat">
+                <h2 data-count="50000">0</h2>
+                <span>Students</span>
+            </div>
+            <div class="stat">
+                <h2 data-count="200">0</h2>
+                <span>Courses</span>
+            </div>
+            <div class="stat">
+                <h2 data-count="100">0</h2>
+                <span>Expert Mentors</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="/OnlineProjectIMG/online.png" alt="Online Learning">
+    </div>
+</section>
+<section class="trusted">
+    <div class="trusted-container">
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-box">
+                <h2 data-target="50000">0</h2>
+                <p>Happy Students</p>
+            </div>
+            <div class="stat-box">
+                <h2 data-target="200">0</h2>
+                <p>Online Courses</p>
+            </div>
+            <div class="stat-box">
+                <h2 data-target="120">0</h2>
+                <p>Expert Mentors</p>
+            </div>
+            <div class="stat-box">
+                <h2 data-target="95">0</h2>
+                <p>Success Rate (%)</p>
+            </div>
+        </div>
+
+        <!-- Trusted By -->
+        <div class="trusted-logos">
+            <p>Trusted by leading institutions & companies</p>
+            <div class="logos">
+                <img src="https://dummyimage.com/120x40/ccc/000&text=Google" alt="Google">
+                <img src="https://dummyimage.com/120x40/ccc/000&text=Microsoft" alt="Microsoft">
+                <img src="https://dummyimage.com/120x40/ccc/000&text=Amazon" alt="Amazon">
+                <img src="https://dummyimage.com/120x40/ccc/000&text=Meta" alt="Meta">
+                <img src="https://dummyimage.com/120x40/ccc/000&text=IBM" alt="IBM">
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- Theme Toggle -->
+<div class="theme-toggle">
+    <button id="toggleTheme">🌙 Dark Mode</button>
+</div>
+
+<section class="courses">
+    <div class="section-title">
+        <h2>Popular Courses</h2>
+        <p>Learn from industry experts & top educators</p>
+    </div>
+
+    <div class="course-grid">
+
+        <div class="course-card">
+            <img src="https://images.unsplash.com/photo-1581091870627-3c4c90b14c8b" alt="">
+            <div class="course-content">
+                <h3>Web Development</h3>
+                <p>HTML, CSS, JavaScript & React</p>
+                <div class="course-meta">
+                    <span>⭐ 4.8</span>
+                    <span>👨‍🎓 12k Students</span>
+                </div>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c" alt="">
+            <div class="course-content">
+                <h3>Data Science</h3>
+                <p>Python, ML, AI & Analytics</p>
+                <div class="course-meta">
+                    <span>⭐ 4.7</span>
+                    <span>👨‍🎓 9k Students</span>
+                </div>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="">
+            <div class="course-content">
+                <h3>Digital Marketing</h3>
+                <p>SEO, Ads, Content Strategy</p>
+                <div class="course-meta">
+                    <span>⭐ 4.6</span>
+                    <span>👨‍🎓 8k Students</span>
+                </div>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="features">
+    <div class="section-title">
+        <h2>Why Choose Us?</h2>
+        <p>Everything you need to succeed in your learning journey</p>
+    </div>
+
+    <div class="features-grid">
+
+        <div class="feature-card">
+            <div class="icon">🎓</div>
+            <h3>Expert Mentors</h3>
+            <p>Learn from industry professionals with real-world experience.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">📚</div>
+            <h3>Updated Curriculum</h3>
+            <p>Courses designed to match current industry demands.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">⏱️</div>
+            <h3>Flexible Learning</h3>
+            <p>Study anytime, anywhere with recorded & live classes.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">🏆</div>
+            <h3>Certifications</h3>
+            <p>Get industry-recognized certificates after completion.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">💬</div>
+            <h3>24/7 Support</h3>
+            <p>Dedicated support to help you whenever you need it.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="icon">💼</div>
+            <h3>Career Guidance</h3>
+            <p>Resume building, mock interviews & placement assistance.</p>
+        </div>
+
+    </div>
+</section>
+<section class="how-it-works">
+    <div class="section-title">
+        <h2>How It Works</h2>
+        <p>Start learning in just 4 simple steps</p>
+    </div>
+
+    <div class="steps-container">
+
+        <div class="step-card">
+            <span class="step-number">1</span>
+            <h3>Create an Account</h3>
+            <p>Sign up using your email or social media in seconds.</p>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">2</span>
+            <h3>Choose a Course</h3>
+            <p>Browse from hundreds of expert-led courses.</p>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">3</span>
+            <h3>Start Learning</h3>
+            <p>Watch lessons, attend live classes & practice.</p>
+        </div>
+
+        <div class="step-card">
+            <span class="step-number">4</span>
+            <h3>Get Certified</h3>
+            <p>Complete the course and earn your certificate.</p>
+        </div>
+
+    </div>
+</section>
+<section class="app-promo">
+    <div class="app-container">
+
+        <div class="app-content">
+            <span class="badge">📱 Mobile App</span>
+            <h2>Learn On The Go</h2>
+            <p>
+                Download our mobile app and access courses, live classes,
+                quizzes, and certificates anytime, anywhere.
+            </p>
+
+            <ul class="features-list">
+                <li>✔ Offline video access</li>
+                <li>✔ Live class notifications</li>
+                <li>✔ Practice tests & quizzes</li>
+                <li>✔ Certificates in one tap</li>
+            </ul>
+
+            <div class="store-buttons">
+                <button class="store-btn android">Google Play</button>
+                <button class="store-btn ios">App Store</button>
+            </div>
+        </div>
+
+        <div class="app-image">
+            <img src="https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb" alt="App Mockup">
+        </div>
+
+    </div>
+</section><section class="mentors">
+    <div class="section-title">
+        <h2>Meet Our Expert Mentors</h2>
+        <p>Learn from professionals with years of industry experience</p>
+    </div>
+
+    <div class="mentor-grid">
+
+        <div class="mentor-card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Mentor">
+            <h3>Rahul Sharma</h3>
+            <span>Web Development</span>
+            <p>10+ years experience in full-stack development.</p>
+            <div class="socials">
+                <a href="#">🌐</a>
+                <a href="#">💼</a>
+                <a href="#">🐦</a>
+            </div>
+        </div>
+
+        <div class="mentor-card">
+            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Mentor">
+            <h3>Neha Verma</h3>
+            <span>Data Science</span>
+            <p>AI & ML expert working with global tech companies.</p>
+            <div class="socials">
+                <a href="#">🌐</a>
+                <a href="#">💼</a>
+                <a href="#">🐦</a>
+            </div>
+        </div>
+
+        <div class="mentor-card">
+            <img src="https://randomuser.me/api/portraits/men/64.jpg" alt="Mentor">
+            <h3>Amit Singh</h3>
+            <span>Digital Marketing</span>
+            <p>SEO & performance marketing specialist.</p>
+            <div class="socials">
+                <a href="#">🌐</a>
+                <a href="#">💼</a>
+                <a href="#">🐦</a>
+            </div>
+        </div>
+
+        <div class="mentor-card">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Mentor">
+            <h3>Pooja Mehta</h3>
+            <span>UI/UX Design</span>
+            <p>Creative designer with top startup experience.</p>
+            <div class="socials">
+                <a href="#">🌐</a>
+                <a href="#">💼</a>
+                <a href="#">🐦</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="testimonials">
+    <div class="section-title">
+        <h2>What Our Students Say</h2>
+        <p>Real success stories from our learners</p>
+    </div>
+
+    <div class="testimonial-slider">
+
+        <button class="nav prev">❮</button>
+
+        <div class="testimonial-track">
+
+            <div class="testimonial-card active">
+                <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="">
+                <h3>Anjali Patel</h3>
+                <span>Web Development</span>
+                <p>
+                    “This platform completely changed my career. The mentors and
+                    course quality are outstanding!”
+                </p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+
+            <div class="testimonial-card">
+                <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="">
+                <h3>Rohit Verma</h3>
+                <span>Data Science</span>
+                <p>
+                    “Easy to understand lessons and excellent support. Highly recommended
+                    for beginners.”
+                </p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+
+            <div class="testimonial-card">
+                <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="">
+                <h3>Priya Singh</h3>
+                <span>Digital Marketing</span>
+                <p>
+                    “The flexible learning system helped me upskill while working full-time.”
+                </p>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+            </div>
+
+        </div>
+
+        <button class="nav next">❯</button>
+    </div>
+</section>
+<section class="pricing">
+    <div class="section-title">
+        <h2>Pricing Plans</h2>
+        <p>Choose a plan that fits your learning goals</p>
+    </div>
+
+    <div class="pricing-grid">
+
+        <div class="price-card">
+            <h3>Basic</h3>
+            <h1>₹499</h1>
+            <span>/ month</span>
+            <ul>
+                <li>✔ Access to 10 Courses</li>
+                <li>✔ Recorded Classes</li>
+                <li>✔ Community Support</li>
+            </ul>
+            <button>Get Started</button>
+        </div>
+
+        <div class="price-card popular">
+            <span class="badge">Most Popular</span>
+            <h3>Pro</h3>
+            <h1>₹999</h1>
+            <span>/ month</span>
+            <ul>
+                <li>✔ All Courses Access</li>
+                <li>✔ Live Classes</li>
+                <li>✔ Certificates</li>
+                <li>✔ Mentor Support</li>
+            </ul>
+            <button>Start Learning</button>
+        </div>
+
+        <div class="price-card">
+            <h3>Premium</h3>
+            <h1>₹1999</h1>
+            <span>/ month</span>
+            <ul>
+                <li>✔ Everything in Pro</li>
+                <li>✔ 1-on-1 Mentorship</li>
+                <li>✔ Career Guidance</li>
+                <li>✔ Placement Support</li>
+            </ul>
+            <button>Join Premium</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="faq">
+    <div class="section-title">
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know before getting started</p>
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <h4>Is this platform beginner-friendly?</h4>
+                <span>+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, all courses are designed for beginners to advanced learners.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <h4>Do I get a certificate?</h4>
+                <span>+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, you receive an industry-recognized certificate after completion.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <h4>Can I cancel my subscription?</h4>
+                <span>+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Absolutely! You can cancel anytime from your account dashboard.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <h4>Do you offer placement support?</h4>
+                <span>+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, we provide career guidance, mock interviews, and referrals.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- NEWSLETTER / CTA -->
+<section class="newsletter">
+    <div class="newsletter-box">
+        <h2>Start Learning Smarter Today 🚀</h2>
+        <p>Join 50,000+ students and get free updates, study tips & course offers.</p>
+
+        <div class="newsletter-form">
+            <input type="email" id="email" placeholder="Enter your email">
+            <button onclick="subscribe()">Subscribe</button>
+        </div>
+
+        <span id="message"></span>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-grid">
+
+        <div class="footer-col">
+            <h3>StudyHub</h3>
+            <p>India’s trusted online learning platform for skills, careers & growth.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Mentors</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Reviews</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Follow Us</h4>
+            <div class="socials">
+                <a href="#">🌐</a>
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">▶️</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 StudyHub. All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+
+
+
+<script src="OnlineProject.js"></script>
+</body>
+</html>
